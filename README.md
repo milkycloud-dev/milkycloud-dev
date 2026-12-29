@@ -16,16 +16,9 @@
   <img src="./assets/divider.svg" alt="" width="840">
 </p>
 
-<table>
-  <tr>
-    <td width="72%" valign="middle">
-      <img src="./assets/metadata.svg" alt="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU (native), PL (C1), EN (B2), DE (B1), PL-PM" width="604">
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <a href="https://milkydev.xyz/"><img src="./assets/mascot.gif" alt="milkydev pixel mascot" width="192" height="192"></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/metadata.svg" alt="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU (native), PL (C1), EN (B2), DE (B1), PL-PM" width="604"><a href="https://milkydev.xyz/"><img src="./assets/mascot.gif" alt="milkydev pixel mascot" width="236"></a>
+</p>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="840">
@@ -57,7 +50,7 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/milkydev"><img src="./assets/btn-telegram.svg" alt="Telegram @milkydev" width="278"></a><a href="https://discord.com/users/331007257221529601"><img src="./assets/btn-discord.svg" alt="Discord @milky_eu" width="284"></a><a href="https://instagram.com/milky_me.ow"><img src="./assets/btn-instagram.svg" alt="Instagram @milky_me.ow" width="278"></a><br><a href="https://milkydev.xyz/"><img src="./assets/btn-website.svg" alt="Website milkydev.xyz" width="420"></a><a href="https://orcid.org/0009-0003-0533-9521"><img src="./assets/btn-orcid.svg" alt="ORCID 0009-0003-0533-9521" width="420"></a>
+  <a href="https://t.me/milkydev"><img src="./assets/btn-telegram.svg" alt="Telegram @milkydev" width="280"></a><a href="https://discord.com/users/331007257221529601"><img src="./assets/btn-discord.svg" alt="Discord @milky_eu" width="280"></a><a href="https://instagram.com/milky_me.ow"><img src="./assets/btn-instagram.svg" alt="Instagram @milky_me.ow" width="280"></a><br><a href="https://milkydev.xyz/"><img src="./assets/btn-website.svg" alt="Website milkydev.xyz" width="420"></a><a href="https://orcid.org/0009-0003-0533-9521"><img src="./assets/btn-orcid.svg" alt="ORCID 0009-0003-0533-9521" width="420"></a>
 </p>
 
 <p align="center">
