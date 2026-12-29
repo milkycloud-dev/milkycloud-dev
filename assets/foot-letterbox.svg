@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="206" height="34" viewBox="0 0 206 34" role="img" aria-label="[ anonymous letterbox ]">
-  <rect x="5" y="4" width="198" height="28" fill="#1647b5" shape-rendering="crispEdges"/>
-  <rect x="2.5" y="1.5" width="197" height="27" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
-  <text x="101.0" y="19.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12.5" font-weight="500">
-    <tspan fill="#acc1d9">[ </tspan><tspan fill="#70e7ff">anonymous letterbox</tspan><tspan fill="#acc1d9"> ]</tspan>
-  </text>
-</svg>

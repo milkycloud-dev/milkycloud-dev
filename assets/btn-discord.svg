@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="54" viewBox="0 0 280 54" role="img" aria-label="@milky_eu">
-  <rect x="8" y="6" width="268" height="44" fill="#1647b5" shape-rendering="crispEdges"/>
-  <rect x="4.5" y="2.5" width="267" height="43" fill="#0d192a" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
-  <g transform="translate(87.8 15) scale(0.75)" fill="#eff7ff">
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="54" viewBox="0 0 284 54" role="img" aria-label="@milky_eu">
+  <rect x="10" y="7" width="268" height="44" fill="#1647b5" shape-rendering="crispEdges"/>
+  <rect x="6.5" y="3.5" width="267" height="43" fill="#0d192a" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
+  <g transform="translate(89.8 16) scale(0.75)" fill="#eff7ff">
     <path fill-rule="evenodd" d="M5 4q2-1 4.5-1.4l.6 1.3q2-.3 3.8 0l.6-1.3Q17 3 19 4q4.7 6 4.5 13.2-2.7 2.2-5.9 3.2l-1.2-2q1.2-.5 2-1.1l-.5-.4q-5.9 2.7-11.8 0l-.5.4 2 1.1-1.2 2Q3.2 19.4.5 17.2.3 10 5 4Zm3.2 5.6a2 2.5 0 1 0 0 5 2 2.5 0 1 0 0-5Zm7.6 0a2 2.5 0 1 0 0 5 2 2.5 0 1 0 0-5Z"/>
   </g>
-  <text x="114.8" y="29" fill="#eff7ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13.5" font-weight="500">@milky_eu</text>
+  <text x="116.8" y="30" fill="#eff7ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13.5" font-weight="500">@milky_eu</text>
 </svg>

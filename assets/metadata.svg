@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="604" height="242" viewBox="0 0 604 242" role="img" aria-label="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU/PL/EN/DE, PL-PM">
-  <rect x="4" y="4" width="600" height="238" fill="#1647b5" shape-rendering="crispEdges"/>
-  <rect x="0.5" y="0.5" width="599" height="237" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="616" height="238" viewBox="0 0 616 238" role="img" aria-label="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU (native), PL (C1), EN (B2), DE (B1), PL-PM">
+  <rect x="4" y="4" width="612" height="234" fill="#1647b5" shape-rendering="crispEdges"/>
+  <rect x="0.5" y="0.5" width="611" height="233" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="16.5" font-weight="700">
+  <text x="20" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="16" font-weight="700">
     <tspan fill="#70e7ff">[ </tspan><tspan fill="#eff7ff">personal metadata</tspan><tspan fill="#70e7ff"> ]</tspan>
   </text>
-  <line x1="22" y1="48" x2="578" y2="48" stroke="#1e3654" stroke-width="1" shape-rendering="crispEdges"/>
+  <line x1="20" y1="47" x2="592" y2="47" stroke="#1e3654" stroke-width="1" shape-rendering="crispEdges"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="14.5">
-    <text x="22" y="76">
+    <text x="20" y="75">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">uptime: </tspan><tspan fill="#eff7ff">since 2000-08-07</tspan>
     </text>
-    <text x="22" y="104">
+    <text x="20" y="103">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">role: </tspan><tspan fill="#eff7ff">Developer &amp; Systems Engineer</tspan>
     </text>
-    <text x="22" y="132">
+    <text x="20" y="131">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">position: </tspan><tspan fill="#70e7ff" font-weight="700">CEO</tspan><tspan fill="#eff7ff"> @ Raiku &#183; </tspan><tspan fill="#70e7ff" font-weight="700">CEO</tspan><tspan fill="#eff7ff"> @ Inflexus</tspan>
     </text>
-    <text x="22" y="160">
+    <text x="20" y="159">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">education: </tspan>
     </text>
-    <g transform="translate(133 146) scale(0.75)" fill="none" stroke="#70e7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(131 145) scale(0.75)" fill="none" stroke="#70e7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="m1 9 11-5 11 5-11 5zM5 11v5q7 6 14 0v-5m3-1.5V16"/>
     </g>
-    <text x="157" y="160" fill="#eff7ff">B.Sc. Computer Science</text>
-    <text x="22" y="188">
+    <text x="155" y="159" fill="#eff7ff">B.Sc. Computer Science</text>
+    <text x="20" y="187">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">languages: </tspan><tspan fill="#eff7ff">RU (native), PL (C1), EN (B2), DE (B1)</tspan>
     </text>
-    <text x="22" y="216">
+    <text x="20" y="215">
       <tspan fill="#70e7ff" font-weight="700">&#187; </tspan><tspan fill="#acc1d9">region: </tspan><tspan fill="#eff7ff">PL-PM</tspan>
     </text>
   </g>
