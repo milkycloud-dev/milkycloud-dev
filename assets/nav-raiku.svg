@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="36" viewBox="0 0 98 36" role="img" aria-label="[ raiku ]">
+  <rect x="5" y="4" width="90" height="30" fill="#1647b5" shape-rendering="crispEdges"/>
+  <rect x="2.5" y="1.5" width="89" height="29" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
+  <text x="47.0" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13" font-weight="500">
+    <tspan fill="#acc1d9" font-weight="500">[ </tspan><tspan fill="#70e7ff">raiku</tspan><tspan fill="#acc1d9" font-weight="500"> ]</tspan>
+  </text>
+</svg>

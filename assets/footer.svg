@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" role="img" aria-label="© 2026 milkydev · Sergi Marchenko">
+  <rect x="3" y="3" width="837" height="40" fill="#1647b5" shape-rendering="crispEdges"/>
+  <rect x="0.5" y="0.5" width="836" height="39" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
+  <text x="18" y="25" fill="#acc1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13">&#169; 2026 milkydev &#183; Sergi Marchenko</text>
+  <text x="820" y="25" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13">
+    <tspan fill="#acc1d9">[ </tspan><tspan fill="#70e7ff">milkydev.xyz</tspan><tspan fill="#acc1d9"> ]</tspan>
+  </text>
+</svg>

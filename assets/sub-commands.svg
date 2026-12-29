@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="30" viewBox="0 0 94 30" role="img" aria-label="Commands">
+  <rect x="3" y="3" width="88" height="25" fill="#1647b5" shape-rendering="crispEdges"/>
+  <rect x="1.5" y="1.5" width="87" height="24" fill="#060b14" stroke="#365377" stroke-width="1" shape-rendering="crispEdges"/>
+  <text x="45.0" y="17.5" text-anchor="middle" fill="#70e7ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12.5" font-weight="500">Commands</text>
+</svg>
