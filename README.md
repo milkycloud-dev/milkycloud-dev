@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/metadata.svg" alt="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU (native), PL (C1), EN (B2), DE (B1), PL-PM" width="616"><a href="https://milkydev.xyz/"><img src="./assets/mascot.gif" alt="milkydev pixel mascot" width="224"></a>
+  <img src="./assets/metadata.svg" alt="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU, PL, EN, DE, PL-PM" width="616"><a href="https://milkydev.xyz/"><img src="./assets/mascot.gif" alt="milkydev pixel mascot" width="224"></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://milkydev.xyz/raiku/"><img src="./assets/card-raiku.svg" alt="Raiku (#1 RU WR) — The largest Discord bot in the Russian-speaking Wild Rift community" width="420"></a><a href="https://inflexus.world/"><img src="./assets/card-inflexus.svg" alt="Inflexus — A universe of handcrafted game servers" width="420"></a><br><a href="https://milkydev.xyz/raiku/commands/"><img src="./assets/sub-commands.svg" alt="Commands" width="207"></a><a href="https://milkydev.xyz/raiku/guides/"><img src="./assets/sub-guides.svg" alt="Guides" width="213"></a><a href="https://inflexus.world/vanilla/"><img src="./assets/sub-vanilla.svg" alt="Vanilla" width="108"></a><a href="https://inflexus.world/notebuns/"><img src="./assets/sub-notebuns.svg" alt="NoteBuns" width="105"></a><a href="https://inflexus.world/citadels/"><img src="./assets/sub-citadels.svg" alt="Citadels" width="105"></a><a href="https://inflexus.world/raiku/"><img src="./assets/sub-raiku.svg" alt="Raiku" width="102"></a>
+  <a href="https://milkydev.xyz/raiku/"><img src="./assets/card-raiku.svg" alt="Raiku (#1 RU WR): The largest Discord bot in the Russian-speaking Wild Rift community" width="420"></a><a href="https://inflexus.world/"><img src="./assets/card-inflexus.svg" alt="Inflexus: Game server network with four separate worlds, custom mechanics, and no wipes" width="420"></a><br><a href="https://milkydev.xyz/raiku/commands/"><img src="./assets/sub-commands.svg" alt="Commands" width="207"></a><a href="https://milkydev.xyz/raiku/guides/"><img src="./assets/sub-guides.svg" alt="Guides" width="213"></a><a href="https://inflexus.world/vanilla/"><img src="./assets/sub-vanilla.svg" alt="Vanilla" width="108"></a><a href="https://inflexus.world/notebuns/"><img src="./assets/sub-notebuns.svg" alt="NoteBuns" width="105"></a><a href="https://inflexus.world/citadels/"><img src="./assets/sub-citadels.svg" alt="Citadels" width="105"></a><a href="https://inflexus.world/raiku/"><img src="./assets/sub-raiku.svg" alt="Raiku" width="102"></a>
 </p>
 
 <p align="center">
