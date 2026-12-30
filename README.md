@@ -1,47 +1,45 @@
-<div align="center">
-
 <p align="center">
-  <a href="https://milkydev.xyz/"><img src="./assets/header.svg" alt="milkydev — Sergi Marchenko" width="840"></a>
+  <a href="https://milkydev.xyz/"><img src="./assets/header.svg" alt="milkydev | Sergi Marchenko" width="840"></a>
 </p>
 
-<p align="center">
-  <a href="https://milkydev.xyz/#links"><img src="./assets/open-to-offers.svg" alt="OPEN TO OFFERS" width="840"></a>
-</p>
+<img src="./assets/mascot.gif" alt="MilkyDev pixel mascot" align="right" width="160">
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="840">
-</p>
+# Hi, I'm Sergi (milkydev)
 
-<p align="center">
-  <img src="./assets/metadata.svg" alt="personal metadata: Developer &amp; Systems Engineer, CEO @ Raiku and Inflexus, B.Sc. Computer Science, RU, PL, EN, DE, PL-PM" width="616"><a href="https://milkydev.xyz/"><img src="./assets/mascot.gif" alt="milkydev pixel mascot" width="224"></a>
-</p>
+I'm a developer and systems engineer based in Poland, and CEO of [Raiku](https://raiku.lol/) and [Inflexus](https://inflexus.world/). I develop and maintain the software those projects run on.
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="840">
-</p>
+I have a B.Sc. in Computer Science. I speak Russian (native), Polish (C1), English (B2) and German (B1).
 
-<p align="center">
-  <img src="./assets/heading-projects.svg" alt="[ flagship projects &amp; ecosystems ]" width="840">
-</p>
+I'm open to work and collaboration. You can find me at [milkydev.xyz](https://milkydev.xyz/).
 
-<p align="center">
-  <a href="https://milkydev.xyz/raiku/"><img src="./assets/card-raiku.svg" alt="Raiku (#1 RU WR): The largest Discord bot in the Russian-speaking Wild Rift community" width="420"></a><a href="https://inflexus.world/"><img src="./assets/card-inflexus.svg" alt="Inflexus: Game server network with four separate worlds, custom mechanics, and no wipes" width="420"></a><br><a href="https://milkydev.xyz/raiku/commands/"><img src="./assets/sub-commands.svg" alt="Commands" width="207"></a><a href="https://milkydev.xyz/raiku/guides/"><img src="./assets/sub-guides.svg" alt="Guides" width="213"></a><a href="https://inflexus.world/vanilla/"><img src="./assets/sub-vanilla.svg" alt="Vanilla" width="108"></a><a href="https://inflexus.world/notebuns/"><img src="./assets/sub-notebuns.svg" alt="NoteBuns" width="105"></a><a href="https://inflexus.world/citadels/"><img src="./assets/sub-citadels.svg" alt="Citadels" width="105"></a><a href="https://inflexus.world/raiku/"><img src="./assets/sub-raiku.svg" alt="Raiku" width="102"></a>
-</p>
+## Projects
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="840">
-</p>
+### [Raiku](https://raiku.lol/)
 
-<p align="center">
-  <img src="./assets/heading-links.svg" alt="[ links &amp; contacts ]" width="840">
-</p>
+Raiku is the largest Discord bot in the Russian-speaking Wild Rift community. I develop the bot to help players find teammates, organize tournaments and manage their communities.
 
-<p align="center">
-  <a href="https://t.me/milkydev"><img src="./assets/btn-telegram.svg" alt="Telegram @milkydev" width="278"></a><a href="https://discord.com/users/331007257221529601"><img src="./assets/btn-discord.svg" alt="Discord @milky_eu" width="284"></a><a href="https://instagram.com/milky_me.ow"><img src="./assets/btn-instagram.svg" alt="Instagram @milky_me.ow" width="278"></a><br><a href="https://milkydev.xyz/"><img src="./assets/btn-website.svg" alt="Website milkydev.xyz" width="420"></a><a href="https://orcid.org/0009-0003-0533-9521"><img src="./assets/btn-orcid.svg" alt="ORCID 0009-0003-0533-9521" width="420"></a>
-</p>
+[Website](https://raiku.lol/) | [Commands](https://raiku.lol/commands) | [Guides](https://raiku.lol/guides)
 
-<p align="center">
-  <a href="mailto:admin@milkydev.xyz"><img src="./assets/btn-email.svg" alt="Email admin@milkydev.xyz" width="236"></a>
-</p>
+### [Inflexus](https://inflexus.world/)
 
-</div>
+A Minecraft network built around four distinct worlds. I develop the server infrastructure, custom game mechanics and tools for long-running communities.
+
+| World | What it's about |
+| --- | --- |
+| [Vanilla](https://inflexus.world/vanilla/) | Classic survival without wipes or land claims, with grief rollback and voice chat. |
+| [NoteBuns](https://inflexus.world/notebuns/) | Modded survival with 100+ mods, Create, the Aether and space exploration. It has its own launcher. |
+| [Citadels](https://inflexus.world/citadels) | Medieval hardcore survival, castle sieges and clan wars without required client mods. Currently in closed alpha. |
+| [Raiku Minecraft](https://inflexus.world/raiku/) | A survival world for the Wild Rift community with Terralith, dungeons and in-game events. |
+
+I also build Minecraft plugins and compatibility patches, a cross-platform launcher for Windows, macOS and Linux, server management panels and chat integrations.
+
+## Activity and service status
+
+- [Live service status](https://milkydev.xyz/#status)
+- [GitHub activity on my website](https://milkydev.xyz/)
+
+## Contact
+
+[Website](https://milkydev.xyz/) | [Telegram](https://t.me/milkydev) | [Discord](https://discord.com/users/331007257221529601) | [Instagram](https://instagram.com/milky_me.ow) | [ORCID](https://orcid.org/0009-0003-0533-9521)
+
+Email: [admin@milkydev.xyz](mailto:admin@milkydev.xyz)
